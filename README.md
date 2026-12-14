@@ -76,3 +76,5 @@ docs/                          Setup and feature documentation
 
 MIT. See [LICENSE](LICENSE) and [Credits](docs/MENTION.md).
 
+## First-run verification
+Before using the Windows desktop adapter on a project you care about, test the action in a disposable project and confirm the result in FL Studio.
