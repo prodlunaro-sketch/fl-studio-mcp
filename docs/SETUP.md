@@ -144,6 +144,8 @@ Then, in your MCP client, ask something like:
 
 > "Connect to FL Studio and show me the current tempo and transport state."
 
+For a direct MIDI bridge check, call `fl_connection_status` from your MCP client before trying project actions.
+
 If that works, the bridge is live. If not, see
 [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md).
 
